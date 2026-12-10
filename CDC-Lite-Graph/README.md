@@ -283,5 +283,6 @@ the tool for their design flow.
 
 ## License
 
-See [`LICENSE`](LICENSE) for the license applicable to this repository.
-Third-party dependencies and tools retain their own licenses.
+This project is licensed under the MIT License.
+
+See the repository's [LICENSE](../LICENSE) file for the full license text.
