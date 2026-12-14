@@ -1,0 +1,2 @@
+[console_scripts]
+sv-genverify = sv_genverify.cli:app
