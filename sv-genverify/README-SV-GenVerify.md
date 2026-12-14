@@ -76,7 +76,7 @@ The intent is to reduce repetitive UVM setup and provide a useful starting point
 
 The included terminal capture shows the FIFO example being processed, five output files being generated, and the Python test completing successfully.
 
-![SV-GenVerify CLI demonstration](cli-demo.png)
+![SV-GenVerify CLI demonstration](cli-demo.jpeg)
 
 
 ## Generated files
