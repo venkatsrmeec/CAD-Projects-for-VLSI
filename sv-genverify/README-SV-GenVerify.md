@@ -67,17 +67,17 @@ The intent is to reduce repetitive UVM setup and provide a useful starting point
 
 ### Architecture and execution flow
 
-![SV-GenVerify architecture and execution flow](docs/images/architecture-flow.png)
+![SV-GenVerify architecture and execution flow](SV-GenVerify%20Architecture%20Flow.png)
 
 ### Internal workflow
 
-![SV-GenVerify internal workflow](docs/images/workflow-infographic.png)
+![SV-GenVerify internal workflow](SV-GenVerify%20Workflow%20Infographic.png)
 
 ### CLI run and test result
 
 The included terminal capture shows the FIFO example being processed, five output files being generated, and the Python test completing successfully.
 
-![SV-GenVerify CLI demonstration](docs/images/cli-demo.png)
+![SV-GenVerify CLI demonstration](cli-demo.png)
 
 ## Generated files
 
