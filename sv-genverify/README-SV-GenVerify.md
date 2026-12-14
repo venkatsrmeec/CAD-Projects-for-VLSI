@@ -66,7 +66,7 @@ The intent is to reduce repetitive UVM setup and provide a useful starting point
 
 ### Architecture and execution flow
 
-![SV-GenVerify architecture and execution flow](SV-GenVerify%20Architecture%20Flow.png)
+![SV-GenVerify architecture and execution flow](SV-GenVerify%20Architecture.png) 
 
 ### Internal workflow
 
